@@ -1,0 +1,48 @@
+=== before (6 replicas, 18 requests)
+      3 200 066f3942b2bd
+      3 200 2604708f4d52
+      3 200 6584e41d738e
+      3 200 e9e574f81dca
+      3 200 f030c882acd8
+      3 200 f9412d4fd23f
+=== stop cloud-lab-backend-1 (id e9e574f81dca) at 10:19:03
+cloud-lab-backend-1
+=== while stopped (18 requests: status time served_by handled_by)
+200 0.009327s 066f3942b2bd 172.21.0.4:5000
+200 60.063056s 2604708f4d52 172.21.0.2:5000, 172.21.0.5:5000
+200 0.007839s f9412d4fd23f 172.21.0.8:5000
+200 0.005167s f030c882acd8 172.21.0.6:5000
+200 0.005763s 6584e41d738e 172.21.0.7:5000
+200 0.013506s 066f3942b2bd 172.21.0.4:5000
+200 0.006931s 2604708f4d52 172.21.0.5:5000
+200 0.006767s f9412d4fd23f 172.21.0.8:5000
+200 0.007031s f030c882acd8 172.21.0.6:5000
+200 0.013397s 6584e41d738e 172.21.0.7:5000
+200 0.005751s 066f3942b2bd 172.21.0.4:5000
+200 0.014648s 2604708f4d52 172.21.0.5:5000
+200 0.004169s f9412d4fd23f 172.21.0.8:5000
+200 0.009652s f030c882acd8 172.21.0.6:5000
+200 0.005912s 6584e41d738e 172.21.0.7:5000
+200 0.012752s 066f3942b2bd 172.21.0.4:5000
+200 0.009666s 2604708f4d52 172.21.0.5:5000
+200 0.006289s f9412d4fd23f 172.21.0.8:5000
+=== loadbalancer log
+2026/12/13 10:20:04 [error] 21#21: *3857 upstream timed out (110: Operation timed out) while connecting to upstream, request: "GET / HTTP/1.1", upstream: "http://172.21.0.2:5000/"
+=== start again at 10:20:06
+cloud-lab-backend-1
+ Container cloud-lab-loadbalancer-1 Started 
+=== after restore (18 requests)
+      3 200 066f3942b2bd
+      3 200 2604708f4d52
+      3 200 6584e41d738e
+      3 200 e9e574f81dca
+      3 200 f030c882acd8
+      3 200 f9412d4fd23f
+=== containers
+cloud-lab-backend-1 | Up 9 seconds
+cloud-lab-backend-2 | Up 20 minutes
+cloud-lab-backend-3 | Up 15 minutes
+cloud-lab-backend-4 | Up 15 minutes
+cloud-lab-backend-5 | Up 15 minutes
+cloud-lab-backend-6 | Up 15 minutes
+cloud-lab-loadbalancer-1 | Up 7 seconds

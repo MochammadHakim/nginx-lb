@@ -1,0 +1,150 @@
+{
+    "metrics": {
+        "vus_max": {
+            "value": 82,
+            "min": 82,
+            "max": 82
+        },
+        "http_req_waiting": {
+            "p(95)": 2666.4970582,
+            "avg": 991.3589798381101,
+            "min": 30.181912,
+            "med": 792.560006,
+            "max": 4239.112683,
+            "p(90)": 2173.3978064000003
+        },
+        "http_req_connecting": {
+            "avg": 0.035837316395864106,
+            "min": 0,
+            "med": 0,
+            "max": 10.947907,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_sending": {
+            "p(90)": 0.0562494,
+            "p(95)": 0.11285579999999969,
+            "avg": 0.08258918611521421,
+            "min": 0.010963,
+            "med": 0.026366,
+            "max": 13.361754
+        },
+        "checks": {
+            "passes": 10155,
+            "fails": 0,
+            "thresholds": {
+                "rate>0.99": false
+            },
+            "value": 1
+        },
+        "iterations": {
+            "count": 3385,
+            "rate": 48.24596535839669
+        },
+        "http_req_duration": {
+            "max": 4239.222647,
+            "p(90)": 2173.4997498,
+            "p(95)": 2666.6328666,
+            "avg": 991.8260736180214,
+            "min": 30.319144,
+            "med": 792.806122,
+            "thresholds": {
+                "p(95)<300": true
+            }
+        },
+        "http_req_receiving": {
+            "p(95)": 1.5270806000000001,
+            "avg": 0.3845045937961593,
+            "min": 0.041896,
+            "med": 0.121893,
+            "max": 29.873355,
+            "p(90)": 0.5190879999999997
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "iteration_duration": {
+            "max": 4442.688081,
+            "p(90)": 2374.9360554,
+            "p(95)": 2872.738774799998,
+            "avg": 1195.6629647447573,
+            "min": 231.090698,
+            "med": 996.297239
+        },
+        "http_reqs": {
+            "count": 3385,
+            "rate": 48.24596535839669
+        },
+        "data_sent": {
+            "rate": 3570.201436521355,
+            "count": 250490
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 3385,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "vus": {
+            "value": 3,
+            "min": 2,
+            "max": 82
+        },
+        "http_req_blocked": {
+            "med": 0.008935,
+            "max": 12.928254,
+            "p(90)": 0.012069399999999997,
+            "p(95)": 0.03101899999999974,
+            "avg": 0.06076980354505193,
+            "min": 0.003791
+        },
+        "data_received": {
+            "rate": 15890.467886031029,
+            "count": 1114896
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 2666.6328666,
+            "avg": 991.8260736180214,
+            "min": 30.319144,
+            "med": 792.806122,
+            "max": 4239.222647,
+            "p(90)": 2173.4997498
+        }
+    },
+    "root_group": {
+        "checks": {
+            "status is 200": {
+                "name": "status is 200",
+                "path": "::status is 200",
+                "id": "6210a8cd14cd70477eba5c5e4cb3fb5f",
+                "passes": 3385,
+                "fails": 0
+            },
+            "body names the serving replica": {
+                "path": "::body names the serving replica",
+                "id": "10dfeb39bc76cfec992242abcbd46876",
+                "passes": 3385,
+                "fails": 0,
+                "name": "body names the serving replica"
+            },
+            "lab ID matches": {
+                "passes": 3385,
+                "fails": 0,
+                "name": "lab ID matches",
+                "path": "::lab ID matches",
+                "id": "a7c94f613ea95f404d09407700b56ad2"
+            }
+        },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {}
+    }
+}

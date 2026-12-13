@@ -1,0 +1,150 @@
+{
+    "metrics": {
+        "http_req_duration": {
+            "p(95)": 2494.693672,
+            "avg": 1178.894667844765,
+            "min": 27.78569,
+            "med": 1073.96537,
+            "max": 3309.483944,
+            "p(90)": 2330.194484,
+            "thresholds": {
+                "p(95)<300": true
+            }
+        },
+        "http_req_failed": {
+            "fails": 2931,
+            "passes": 0,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "iterations": {
+            "count": 2931,
+            "rate": 41.78705053883691
+        },
+        "checks": {
+            "passes": 8793,
+            "fails": 0,
+            "thresholds": {
+                "rate>0.99": false
+            },
+            "value": 1
+        },
+        "http_req_receiving": {
+            "min": 0.041841,
+            "med": 0.114104,
+            "max": 53.440296,
+            "p(90)": 0.420526,
+            "p(95)": 0.8460135,
+            "avg": 0.2755022534971001
+        },
+        "data_sent": {
+            "count": 216894,
+            "rate": 3092.2417398739312
+        },
+        "http_req_duration{expected_response:true}": {
+            "med": 1073.96537,
+            "max": 3309.483944,
+            "p(90)": 2330.194484,
+            "p(95)": 2494.693672,
+            "avg": 1178.894667844765,
+            "min": 27.78569
+        },
+        "http_reqs": {
+            "count": 2931,
+            "rate": 41.78705053883691
+        },
+        "vus": {
+            "max": 82,
+            "value": 4,
+            "min": 2
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "iteration_duration": {
+            "med": 1275.730055,
+            "max": 3518.185423,
+            "p(90)": 2533.898718,
+            "p(95)": 2695.879316,
+            "avg": 1381.22974241897,
+            "min": 228.58327
+        },
+        "http_req_connecting": {
+            "p(95)": 0,
+            "avg": 0.049229980552712375,
+            "min": 0,
+            "med": 0,
+            "max": 23.938873,
+            "p(90)": 0
+        },
+        "http_req_blocked": {
+            "min": 0.00383,
+            "med": 0.00841,
+            "max": 50.25386,
+            "p(90)": 0.011177,
+            "p(95)": 0.021651499999999997,
+            "avg": 0.08132756601842381
+        },
+        "http_req_sending": {
+            "p(95)": 0.099535,
+            "avg": 0.06063004060047773,
+            "min": 0.011472,
+            "med": 0.024815,
+            "max": 22.925838,
+            "p(90)": 0.050387
+        },
+        "http_req_waiting": {
+            "avg": 1178.5585355506662,
+            "min": 27.571462,
+            "med": 1073.824689,
+            "max": 3309.415937,
+            "p(90)": 2330.058219,
+            "p(95)": 2494.4994615
+        },
+        "data_received": {
+            "count": 963982,
+            "rate": 13743.42018168853
+        },
+        "vus_max": {
+            "min": 82,
+            "max": 82,
+            "value": 82
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "status is 200": {
+                "id": "6210a8cd14cd70477eba5c5e4cb3fb5f",
+                "passes": 2931,
+                "fails": 0,
+                "name": "status is 200",
+                "path": "::status is 200"
+            },
+            "body names the serving replica": {
+                "fails": 0,
+                "name": "body names the serving replica",
+                "path": "::body names the serving replica",
+                "id": "10dfeb39bc76cfec992242abcbd46876",
+                "passes": 2931
+            },
+            "lab ID matches": {
+                "name": "lab ID matches",
+                "path": "::lab ID matches",
+                "id": "a7c94f613ea95f404d09407700b56ad2",
+                "passes": 2931,
+                "fails": 0
+            }
+        }
+    }
+}
